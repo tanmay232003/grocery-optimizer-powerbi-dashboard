@@ -185,8 +185,7 @@ Below are the three dashboard pages developed in this project, each designed to 
 https://github.com/tanmay232003/grocery-optimizer-powerbi-dashboard/blob/main/DASHBOARD%20OVERVIEW.png
 
 🛒 Platform Comparison Dashboard
-
-
+https://github.com/tanmay232003/grocery-optimizer-powerbi-dashboard/blob/main/PLATFORM%20ANALYSIS.png
 
 🌍 Sales Analysis Dashboard
 

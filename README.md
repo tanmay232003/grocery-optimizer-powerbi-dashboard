@@ -149,23 +149,37 @@ Data Model Highlights
 - Interactive Cross-Filtering
 
 # 🛠️ Tools & Technologies Used
-•	Power BI Desktop 
+•	Power BI Desktop
+
 •	Power Query 
+
 •	DAX (Data Analysis Expressions) 
+
 •	Microsoft Excel 
+
 •	Star Schema Data Modeling 
+
 •	Interactive Slicers 
+
 •	Bookmarks & Page Navigation 
+
 •	KPI Cards 
+
 •	Treemap 
+
 •	Donut Charts 
+
 •	Bar & Line Charts 
+
 •	Matrix Visual 
+
 •	Map Visual 
+
 •	Custom Dashboard UI Design
 
 # 🚀 Future Enhancements
 Although the current dashboard provides comprehensive business insights, the following enhancements can make it even more powerful:
+
 🔄 Integrate real-time data using SQL Server or cloud-based data sources.
 
 📈 Add predictive sales forecasting using Power BI forecasting or Machine Learning.

@@ -39,7 +39,7 @@ Instead of analyzing each platform separately, the dashboard provides an interac
 
 ✔ Modern Dashboard UI
 
-# 📊 Dashboard Overview
+# 📌 Dashboard Overview
 
 📈 Executive Dashboard
 Provides a complete overview of business performance through key KPIs and interactive visualizations, helping users quickly understand overall sales trends and product performance.
@@ -116,7 +116,7 @@ Key Features:
 - 40+ DAX Measures
 - Power Query Data Transformation
 
-# 📊 Key KPIs
+# 📌 Key KPIs
 - Total Revenue
 - Total Orders
 - Total Quantity Sold
@@ -128,7 +128,7 @@ Key Features:
 - State & City-wise Sales Analysis
 - Top Products & Category Performance
 
-# 🗂️ Data Model
+# 📌 Data Model
 The dashboard is built using a **Star Schema** to improve performance and simplify data analysis.
 
 Fact Table
@@ -148,7 +148,7 @@ Data Model Highlights
 - Optimized for DAX Calculations
 - Interactive Cross-Filtering
 
-# 🛠️ Tools & Technologies Used
+# 📌 Tools & Technologies Used
 •	Power BI Desktop
 
 •	Power Query 
@@ -177,7 +177,7 @@ Data Model Highlights
 
 •	Custom Dashboard UI Design
 
-# 🚀 Future Enhancements
+# 📌 Future Enhancements
 Although the current dashboard provides comprehensive business insights, the following enhancements can make it even more powerful:
 
 🔄 Integrate real-time data using SQL Server or cloud-based data sources.

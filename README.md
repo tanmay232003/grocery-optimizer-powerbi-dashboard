@@ -1,7 +1,7 @@
 # 📌 Grocery Optimizer Dashboard
 An Interactive Power BI Dashboard for Grocery Sales & Platform Performance Analysis
 
-# Project Description
+# 📌 Project Description
 Grocery Optimizer Dashboard is an interactive Power BI Business Intelligence project designed to compare the performance of Blinkit, Zepto, Swiggy Instamart, and BigBasket. 
 It provides actionable insights into revenue, sales trends, product performance, customer ratings, delivery efficiency, and geographic sales through interactive dashboards, dynamic KPIs, and advanced data visualizations.
 

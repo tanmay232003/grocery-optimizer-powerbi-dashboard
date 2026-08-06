@@ -24,12 +24,19 @@ Instead of analyzing each platform separately, the dashboard provides an interac
 # 📌 Project Highlights
 
 ✔ 3 Interactive Dashboard Pages
+
 ✔ 40+ DAX Measures
+
 ✔ Star Schema Data Model
+
 ✔ Interactive Navigation & Bookmarks
+
 ✔ Geographic Sales Analysis
+
 ✔ Platform Performance Comparison
+
 ✔ Dynamic KPI Cards
+
 ✔ Modern Dashboard UI
 
 # 📊 Dashboard Overview
@@ -38,33 +45,51 @@ Instead of analyzing each platform separately, the dashboard provides an interac
 Provides a complete overview of business performance through key KPIs and interactive visualizations, helping users quickly understand overall sales trends and product performance.
 Key Features:
 •	Revenue, Orders, Quantity, Profit, Rating & Delivery KPIs 
+
 •	Monthly Revenue Trend 
+
 •	Platform-wise Revenue Comparison 
+
 •	Revenue Distribution 
+
 •	Category Performance (Treemap) 
+
 •	Top Products by Revenue 
+
 •	Interactive Filters & Navigation 
 
 🛒 Platform Comparison Dashboard
 Designed to compare the performance of Blinkit, Zepto, Swiggy Instamart, and BigBasket using multiple business metrics, making it easy to identify the best-performing platform.
 Key Features:
-•	Platform-wise Revenue Comparison 
-•	Revenue Share Analysis 
-•	Average Delivery Time Comparison 
-•	Monthly Revenue Trend by Platform 
+•	Platform-wise Revenue Comparison
+
+•	Revenue Share Analysis
+
+•	Average Delivery Time Comparison
+
+•	Monthly Revenue Trend by Platform
+
 •	Platform Performance Matrix 
+
 •	Revenue Leader, Best Rated, Fastest Delivery & Highest Discount Highlights 
+
 •	Interactive Slicers & Dynamic KPIs
 
 🌍 Sales Analysis Dashboard
 Focused on geographic sales analysis to understand how different states and cities contribute to overall business performance.
 Key Features:
 •	India Sales Map 
+
 •	Top 5 States by Revenue 
+
 •	Top 10 Cities by Revenue 
+
 •	Sales by Day of Week 
+
 •	Weekday vs Weekend Revenue Distribution 
+
 •	Stock Status Distribution 
+
 •	Interactive Geographic Filtering 
 
 # ✨ Dashboard Features

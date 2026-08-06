@@ -1,4 +1,4 @@
-# 🛒 Grocery Optimizer Dashboard
+# 📌 Grocery Optimizer Dashboard
 An Interactive Power BI Dashboard for Grocery Sales & Platform Performance Analysis
 
 # Project Description
@@ -98,7 +98,7 @@ Key Features:
 
 •	Interactive Geographic Filtering 
 
-# ✨ Dashboard Features
+# 📌 Dashboard Features
 
 - Executive Dashboard
 - Platform Comparison Dashboard

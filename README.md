@@ -182,9 +182,10 @@ Data Model Highlights
 Below are the three dashboard pages developed in this project, each designed to provide actionable insights into grocery sales performance, platform comparison, and Sales analysis through interactive Power BI visualizations.
 
 📊 Executive Dashboard
-
+https://github.com/tanmay232003/grocery-optimizer-powerbi-dashboard/blob/main/DASHBOARD%20OVERVIEW.png
 
 🛒 Platform Comparison Dashboard
+
 
 
 🌍 Sales Analysis Dashboard

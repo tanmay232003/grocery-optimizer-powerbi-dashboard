@@ -177,6 +177,19 @@ Data Model Highlights
 
 •	Custom Dashboard UI Design
 
+## 📌 Dashboard Screenshots
+
+Below are the three dashboard pages developed in this project, each designed to provide actionable insights into grocery sales performance, platform comparison, and Sales analysis through interactive Power BI visualizations.
+
+📊 Executive Dashboard
+
+
+🛒 Platform Comparison Dashboard
+
+
+🌍 Sales Analysis Dashboard
+
+
 # 📌 Future Enhancements
 Although the current dashboard provides comprehensive business insights, the following enhancements can make it even more powerful:
 

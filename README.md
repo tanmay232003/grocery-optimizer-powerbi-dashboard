@@ -43,7 +43,9 @@ Instead of analyzing each platform separately, the dashboard provides an interac
 
 📈 Executive Dashboard
 Provides a complete overview of business performance through key KPIs and interactive visualizations, helping users quickly understand overall sales trends and product performance.
+
 Key Features:
+
 •	Revenue, Orders, Quantity, Profit, Rating & Delivery KPIs 
 
 •	Monthly Revenue Trend 
@@ -60,7 +62,9 @@ Key Features:
 
 🛒 Platform Comparison Dashboard
 Designed to compare the performance of Blinkit, Zepto, Swiggy Instamart, and BigBasket using multiple business metrics, making it easy to identify the best-performing platform.
+
 Key Features:
+
 •	Platform-wise Revenue Comparison
 
 •	Revenue Share Analysis
@@ -77,7 +81,9 @@ Key Features:
 
 🌍 Sales Analysis Dashboard
 Focused on geographic sales analysis to understand how different states and cities contribute to overall business performance.
+
 Key Features:
+
 •	India Sales Map 
 
 •	Top 5 States by Revenue 
@@ -161,10 +167,15 @@ Data Model Highlights
 # 🚀 Future Enhancements
 Although the current dashboard provides comprehensive business insights, the following enhancements can make it even more powerful:
 🔄 Integrate real-time data using SQL Server or cloud-based data sources.
+
 📈 Add predictive sales forecasting using Power BI forecasting or Machine Learning.
+
 💰 Introduce a dedicated Discount Analysis dashboard.
+
 📱 Design a mobile-optimized Power BI layout.
+
 🔔 Implement data refresh scheduling and alert notifications.
+
 🌐 Publish the dashboard to the Power BI Service for online access and collaboration.
 
 
